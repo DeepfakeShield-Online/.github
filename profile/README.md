@@ -1,30 +1,49 @@
-# DeepFakeShield
+# 🛡️ DeepFakeShield
 
 ### Deepfake detection for images and videos · Face liveness detection
 
 [![Get an API key](https://img.shields.io/badge/Get_an_API_key-0969DA?style=for-the-badge&logo=keycdn&logoColor=white)](https://deepfakeshield.online/) [![API reference](https://img.shields.io/badge/API_reference-182B45?style=for-the-badge)](https://deepfakeshield.online/deepfake-detection-api/docs/) [![API pricing](https://img.shields.io/badge/API_credit_packs-087E70?style=for-the-badge)](https://deepfakeshield.online/deepfake-detection-api/)
 
-Check a photo, video or selfie in your browser, or use the same detection services from your backend. Each developer guide includes Python and cURL examples, file limits and instructions for retrieving results.
+Has a face been swapped in a photo? Does a video show signs of facial manipulation? Could a selfie be a screen replay? Choose a tool below to check a file online, or open its developer guide to add the check to your application.
 
-## Choose your detector
+## 🔍 Choose your detector
 
-| Developer guide | What you can check | Online tool | API cost |
+| Developer guide | What you can check | Online tool | Per API check |
 | --- | --- | --- | --- |
-| **[Deepfake Image Detector](https://github.com/DeepfakeShield-Online/deepfake-image-detector)** | Face swaps in photos and profile images | [Check a photo ↗](https://deepfakeshield.online/deepfake-image-detector/) | 1 credit |
-| **[Deepfake Video Detector](https://github.com/DeepfakeShield-Online/deepfake-video-detector)** | Facial manipulation in MP4 and MOV clips | [Check a video ↗](https://deepfakeshield.online/deepfake-video-detector/) | 5 credits |
-| **[Face Liveness Detector](https://github.com/DeepfakeShield-Online/face-liveness-detector)** | Printed photos and screen replays in selfie checks | [Check a selfie ↗](https://deepfakeshield.online/face-liveness-detector/) | 2 credits |
+| 🖼️ **[Deepfake Image Detector](https://github.com/DeepfakeShield-Online/deepfake-image-detector)** | Face swaps in photos and profile images | [Check a photo ↗](https://deepfakeshield.online/deepfake-image-detector/) | 1 credit |
+| 🎬 **[Deepfake Video Detector](https://github.com/DeepfakeShield-Online/deepfake-video-detector)** | Facial manipulation in MP4 and MOV clips | [Check a video ↗](https://deepfakeshield.online/deepfake-video-detector/) | 5 credits |
+| 👤 **[Face Liveness Detector](https://github.com/DeepfakeShield-Online/face-liveness-detector)** | Printed photos and screen replays in selfie checks | [Check a selfie ↗](https://deepfakeshield.online/face-liveness-detector/) | 2 credits |
 
-## Start with one API key
+## 🚀 DeepFakeShield Developer API
+
+**One API key works across all three detectors.** Each guide includes runnable **Python** and **JavaScript (Node.js)** examples, **cURL** commands, upload limits and sample JSON responses.
 
 > [!IMPORTANT]
 > **To get your API key, visit [deepfakeshield.online](https://deepfakeshield.online/).** Sign in and open the [developer dashboard](https://deepfakeshield.online/dashboard/developers) to generate a key. You can view your API key there anytime and use the **Copy** button to copy it.
 
-1. **Choose a detector.** Use the image or video API for media review and the face liveness API for selfie anti-spoofing.
-2. **Add API credits.** One-time [developer credit packs](https://deepfakeshield.online/deepfake-detection-api/) are separate from website credits. One key works with all three endpoints.
-3. **Submit your first file.** Follow a guide above, save the returned job ID and retrieve the JSON result. Keep the key on your server.
+💳 Choose a [one-time API credit pack](https://deepfakeshield.online/deepfake-detection-api/). API credits and website credits have separate balances.
 
-### What does a result mean?
+### Try your first image check
 
-A deepfake check looks for facial manipulation. A liveness check assesses how a face was presented. Neither establishes identity. Review uncertain results alongside the original media before making decisions that affect people.
+Download the [Python image example](https://github.com/DeepfakeShield-Online/deepfake-image-detector/raw/refs/heads/main/check.py) into the same folder as a photo you have permission to upload. Open a terminal there and replace `portrait.jpg` with your filename.
 
-[Visit DeepFakeShield](https://deepfakeshield.online/) · [REST API documentation](https://deepfakeshield.online/deepfake-detection-api/docs/) · [Contact the team](mailto:contact@deepfakeshield.online)
+```bash
+python check.py portrait.jpg
+```
+
+Paste your API key at the hidden prompt. The script uploads the photo, prints a job ID and waits for the JSON result. A completed image check uses **1 API credit**.
+
+[Explore the REST API documentation →](https://deepfakeshield.online/deepfake-detection-api/docs/)
+
+## 💡 Use cases
+
+- **Online dating and social media** · Flag possible face swaps in reported profile photos for moderator review.
+- **Remote onboarding and eKYC** · Check a selfie for signs of a printed photo or screen replay alongside identity verification.
+- **Content moderation** · Prioritize uploaded clips that show signs of facial manipulation for human review.
+- **Newsrooms and fact-checking** · Compare a flagged clip with the original recording before quoting or sharing it.
+
+> A detection result is one piece of evidence. A live selfie alone cannot establish identity, and a video check cannot verify what a speaker claims.
+
+## 🌐 Get started
+
+**[Try DeepFakeShield online](https://deepfakeshield.online/)** · [Open the developer dashboard](https://deepfakeshield.online/dashboard/developers) · [Contact the team](mailto:contact@deepfakeshield.online)
