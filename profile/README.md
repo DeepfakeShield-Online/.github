@@ -1,8 +1,15 @@
+[![DeepFakeShield — Deepfake Detection APIs](https://raw.githubusercontent.com/DeepfakeShield-Online/.github/main/banner.svg)](https://deepfakeshield.online/)
+
+[![Get an API key](https://img.shields.io/badge/Get_an_API_key-E65516?style=for-the-badge)](https://deepfakeshield.online/) [![API reference](https://img.shields.io/badge/API_reference-313236?style=for-the-badge)](https://deepfakeshield.online/deepfake-detection-api/docs/) [![API pricing](https://img.shields.io/badge/API_credit_packs-505156?style=for-the-badge)](https://deepfakeshield.online/deepfake-detection-api/)
+
+> [!IMPORTANT]
+> **🔑 Get your API key at [deepfakeshield.online](https://deepfakeshield.online/)**
+>
+> Sign in and open the [Developer Dashboard](https://deepfakeshield.online/dashboard/developers). Generate a key or use **Copy** to copy your existing key anytime. One key works for image, video and face liveness checks.
+>
+> Keep your key on your server. Send it with each request as `Authorization: Bearer YOUR_API_KEY`.
+
 # DeepFakeShield
-
-### Deepfake detection for images and videos · Face liveness detection
-
-[![Get an API key](https://img.shields.io/badge/Get_an_API_key-0969DA?style=for-the-badge&logo=keycdn&logoColor=white)](https://deepfakeshield.online/) [![API reference](https://img.shields.io/badge/API_reference-182B45?style=for-the-badge)](https://deepfakeshield.online/deepfake-detection-api/docs/) [![API pricing](https://img.shields.io/badge/API_credit_packs-087E70?style=for-the-badge)](https://deepfakeshield.online/deepfake-detection-api/)
 
 Has a face been swapped in a photo? Does a video show signs of facial manipulation? Could a selfie be a screen replay? Choose a tool below to check a file online, or open its developer guide to add the check to your application.
 
@@ -16,10 +23,7 @@ Has a face been swapped in a photo? Does a video show signs of facial manipulati
 
 ## 🚀 DeepFakeShield Developer API
 
-**One API key works across all three detectors.** Each guide includes runnable **Python** and **JavaScript (Node.js)** examples, **cURL** commands, upload limits and sample JSON responses.
-
-> [!IMPORTANT]
-> **To get your API key, visit [deepfakeshield.online](https://deepfakeshield.online/).** Sign in and open the [developer dashboard](https://deepfakeshield.online/dashboard/developers) to generate a key. You can view your API key there anytime and use the **Copy** button to copy it.
+Each guide includes runnable **Python** and **JavaScript (Node.js)** examples, **cURL** commands, upload limits and sample JSON responses.
 
 💳 Choose a [one-time API credit pack](https://deepfakeshield.online/deepfake-detection-api/). API credits and website credits have separate balances.
 
