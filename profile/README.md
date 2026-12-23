@@ -1,4 +1,4 @@
-# 🛡️ DeepFakeShield
+# DeepFakeShield
 
 ### Deepfake detection for images and videos · Face liveness detection
 
