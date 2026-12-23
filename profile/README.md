@@ -17,7 +17,7 @@ Check a photo, video or selfie in your browser, or use the same detection servic
 ## Start with one API key
 
 > [!IMPORTANT]
-> **To get your API key, visit [deepfakeshield.online](https://deepfakeshield.online/).** Sign in, open the developer dashboard and generate a key. Save it immediately. The full key appears only once.
+> **To get your API key, visit [deepfakeshield.online](https://deepfakeshield.online/).** Sign in and open the [developer dashboard](https://deepfakeshield.online/dashboard/developers) to generate a key. You can view your API key there anytime and use the **Copy** button to copy it.
 
 1. **Choose a detector.** Use the image or video API for media review and the face liveness API for selfie anti-spoofing.
 2. **Add API credits.** One-time [developer credit packs](https://deepfakeshield.online/deepfake-detection-api/) are separate from website credits. One key works with all three endpoints.
