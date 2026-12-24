@@ -50,4 +50,14 @@ Paste your API key at the hidden prompt. The script uploads the photo, prints a 
 
 ## 🌐 Get started
 
-**[Try DeepFakeShield online](https://deepfakeshield.online/)** · [Open the developer dashboard](https://deepfakeshield.online/dashboard/developers) · [Contact the team](mailto:contact@deepfakeshield.online)
+**[Try DeepFakeShield online](https://deepfakeshield.online/)** · [Open the developer dashboard](https://deepfakeshield.online/dashboard/developers)
+
+## 💬 Contact & Support
+
+Need help integrating the API, understanding a detection result, or choosing a credit pack? Reach the DeepFakeShield team through any of these channels.
+
+- 📧 **Email** · [contact@deepfakeshield.online](mailto:contact@deepfakeshield.online)
+- 💬 **WhatsApp** · [+1 (786) 490-7472](https://wa.me/17864907472)
+- ✈️ **Telegram** · [@deepfakeshield_online](https://t.me/deepfakeshield_online)
+
+For API issues, include the endpoint and HTTP status code if available. Please leave out API keys and personal data.
